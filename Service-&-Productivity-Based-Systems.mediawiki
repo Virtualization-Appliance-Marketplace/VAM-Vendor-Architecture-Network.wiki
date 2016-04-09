@@ -2,20 +2,20 @@
 The SuperWikia Technology Park (aka- Technology Center) adheres and conforms to a uniform code of technology development. Its combined proxeum and guild contributions make up the codes' operating codex, which works in conjunction with the SuperWikia 'Advanced Terminology Index' in constructing article coherency and continuity. Below is a listing of the codex and its core components:
 
 ===Service Based Transcribed Materials-===
-*Section 1. [[Signal Products]]
-*Section 2. [[Technology Products]]
-*Section 3. [[Application Products]]
-*Section 4. [[Processing Products]]
-*Section 5. [[Logrithm Products]]
-*Section 6. [[Electronic Products]]
-*Section 7. [[System Products]]
+*Series 1. [[Signal Products Servelets]]
+*Series 2. [[Technology Products Servelets]]
+*Series 3. [[Application Products Servelets]]
+*Series 4. [[Processing Products Servelets]]
+*Series 5. [[Logrithm Products Servelets]]
+*Series 6. [[Electronic Products Servelets]]
+*Series 7. [[System Products Servelets]]
 
 ===Productivity Based Transcribed Materials-===
 
-*Section 8. [[Network Productivity]]
-*Section 9. [[Online Productivity]]
-*Section 10. [[Directory Productivity]]
-*Section 11. [[Node Component Productivity]]
-*Section 12. [[Anode Component Productivity]]
-*Section 13. [[Resistor Component Productivity]]
-*Section 14. [[Board Family Productivity]]
+*Series 8. [[Network Productivity Servelets]]
+*Series 9. [[Online Productivity Servelets]]
+*Series 10. [[Directory Productivity Servelets]]
+*Series 11. [[Node Component Productivity Servelets]]
+*Series 12. [[Anode Component Productvity Servelets]]
+*Series 13. [[Resistor Component Productivity Servelets]]
+*Series 14. [[Board Family Productivity Servelets]]
