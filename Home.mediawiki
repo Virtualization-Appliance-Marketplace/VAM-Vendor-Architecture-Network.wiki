@@ -42,7 +42,7 @@ Regarding Uninet-Trans Industrial Authorized Semicom Uniformed Operating Infrast
 **In Regulating '''SIS-Tradepool Consortium''' ''[[System Administration & Pantheon Based Systems]]''...
 
 ==Excerpts and Appended Graphics for Labcoat==
-Excerpting is a simplification process for building microarchitecture objects. It uses graphical illustrations, such as those built using [[KiCAD]]-type VHDL interpreters versus hard coding to create virtual designs that can be used as a virtual semiconductor appliance. Appended Graphics are built upon the polygon object as newly created cores and written into the chipset memory. This process can be excerpted precisely to industrial specification certification.
+Excerpting is a simplification process for building microarchitecture objects. It uses graphical illustrations, such as those built using [ https://github.com/Virtualization-Appliance-Marketplace/VAM-KiCAD-Library KiCAD]-type VHDL interpreters versus hard coding to create virtual designs that can be used as a virtual semiconductor appliance. Appended Graphics are built upon the polygon object as newly created cores and written into the chipset memory. This process can be excerpted precisely to industrial specification certification.
 
 ==Logistical Support for Refactoring VAM Appliances==
 
